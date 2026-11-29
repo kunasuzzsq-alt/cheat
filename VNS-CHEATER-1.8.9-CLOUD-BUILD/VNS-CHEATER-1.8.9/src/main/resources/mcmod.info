@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "vnscheater",
+    "name": "VNS CHEATER - Training Edition",
+    "description": "Client-side practice HUD and visual training tools for private worlds.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["VNS"],
+    "credits": "VNS",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
