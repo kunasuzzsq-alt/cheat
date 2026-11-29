@@ -1,3 +1,4 @@
+
 name: Build VNS CHEATER 1.8.9
 
 on:
@@ -22,6 +23,7 @@ jobs:
           unzip -q /tmp/gradle.zip -d /tmp
 
       - name: Build mod
+        working-directory: VNS-CHEATER-1.8.9-CLOUD-BUILD/VNS-CHEATER-1.8.9
         run: |
           /tmp/gradle-2.14.1/bin/gradle --no-daemon setupDecompWorkspace build
 
@@ -29,5 +31,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: VNS-CHEATER-Minecraft-1.8.9
-          path: build/libs/*.jar
+          path: VNS-CHEATER-1.8.9-CLOUD-BUILD/VNS-CHEATER-1.8.9/build/libs/*.jar
           if-no-files-found: error
